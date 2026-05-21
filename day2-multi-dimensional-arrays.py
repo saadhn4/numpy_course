@@ -35,3 +35,8 @@ print(arr[0, 1, 0])
 # printing DIE
 word = arr[0, 1, 0] + arr[0, 2, 2] + arr[0, 1, 1]
 print(word)
+
+my_name = arr[2, 0, 0] + arr[0, 0, 0] + arr[0, 0, 0] + arr[0, 1, 0]
+sameers_name = arr[2, 0, 0] + arr[0, 0, 0] + arr[1, 1, 0]
+print(my_name)
+print(sameers_name)
