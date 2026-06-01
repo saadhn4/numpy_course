@@ -50,12 +50,41 @@ import numpy as np
 # and other operations
 
 # 5. Comparisons
-scores = np.array([35, 60, 75, 90, 100])
+# scores = np.array([35, 60, 75, 90, 100])
 
-print(scores == 100)
-print(scores >= 60)
-print(scores < 60)
+# print(scores == 100)
+# print(scores >= 60)
+# print(scores < 60)
 
-scores[scores < 60] = 0
+# scores[scores < 60] = 0
 
-print(scores)
+# print(scores)
+
+# *****3. Broadcasting practice*****
+
+# a = np.array([1, 2, 3])
+# print(a * 5)
+
+# arr = np.array([[1, 2, 3], [4, 5, 6]])
+
+# row = np.array([10, 20, 30])
+
+# print(arr + row)
+
+# arr = np.array([[1, 2, 3], [4, 5, 6]])
+
+# col = np.array([[10], [20]])
+
+# print(arr + col)
+
+# a = np.ones((3, 4))
+# b = np.ones((4,))
+# print(a + b)
+
+marks = np.array([[50, 60, 70], [80, 75, 90], [40, 55, 65]])
+
+bonus = np.array([5, 10, 0])
+
+print(marks.shape)
+print(bonus.shape)
+print(marks + bonus)
